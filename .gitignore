@@ -1,0 +1,17 @@
+# Binaries
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+EOF
+
+gemm_bench
